@@ -1,20 +1,20 @@
 {
-  "name": "pyprintf",
-  "package": "pyprintf",
-  "version": "1.0.0",
-  "title": "مكتبة pyprintf — مكتبة pyprintf للغة APL للغة APL",
-  "description": "مكتبة pyprintf للغة APL. كلمات عربية للغة APL تلف حزمة pyprintf.",
-  "entry": "pyprintf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyprintf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyprintf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyprintf"
+ "name": "pyprintf",
+ "package": "pyprintf",
+ "version": "1.0.0",
+ "title": "مكتبة pyprintf للغة APL",
+ "description": "مكتبة pyprintf للغة APL. كلمات عربية للغة APL تلف حزمة pyprintf.",
+ "entry": "pyprintf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyprintf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyprintf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyprintf"
 }
